@@ -2836,3 +2836,41 @@ body { line-height: var(--lh-text); }
 @media (min-width: 900px) {
   .hero-photo { max-width: 380px; }
 }
+
+/* --------------------------------------------------------------------------
+   Projects: one-line outcomes, text tiles for projects without a visual,
+   and the compact Earlier work list on the Projects page.
+   -------------------------------------------------------------------------- */
+.card p.outcome,
+.case p.outcome {
+  margin: var(--s-1) 0 0;
+  max-width: 60ch;
+  color: var(--ink);
+  font-weight: 500;
+}
+.case p.outcome { margin: 0 0 var(--s-2); }
+
+/* Draft copy waiting on real numbers: visible only until it's replaced */
+[data-placeholder] {
+  outline: 1px dashed var(--em);
+  outline-offset: 3px;
+}
+
+.thumb--text {
+  display: grid;
+  place-items: center;
+  background: var(--olive-200) !important;
+  color: var(--ink);
+}
+.thumb--text span {
+  font-family: var(--title);
+  font-size: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+  letter-spacing: -0.03em;
+}
+.case .thumb--text span { font-size: 1.125rem; }
+
+.earlier { margin: var(--s-6) 0 var(--s-4); }
+.earlier h2 { margin: 0 0 var(--s-2); color: var(--ink-2); }
+.earlier ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-1); }
+.earlier li { color: var(--ink-2); max-width: 70ch; }
+.case p.kind { margin: 0 0 var(--s-1); color: var(--ink-2); }
