@@ -2874,3 +2874,18 @@ body { line-height: var(--lh-text); }
 .earlier ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-1); }
 .earlier li { color: var(--ink-2); max-width: 70ch; }
 .case p.kind { margin: 0 0 var(--s-1); color: var(--ink-2); }
+
+/* Projects: plain text, not pills */
+.card p.outcome,
+.case p.outcome { font-weight: 400; color: var(--ink-2); font-size: var(--fs-sm); }
+.cards .chips li,
+.cases .chips li {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--ink-2);
+}
+.cards .chips li + li::before,
+.cases .chips li + li::before { content: "·"; margin-right: 6px; }
+.cards .chips,
+.cases .chips { gap: 0 6px; }
