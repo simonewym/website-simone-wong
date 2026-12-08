@@ -2889,3 +2889,6 @@ body { line-height: var(--lh-text); }
 .cases .chips li + li::before { content: "·"; margin-right: 6px; }
 .cards .chips,
 .cases .chips { gap: 0 6px; }
+
+/* No blinking availability dot */
+.status .pulse { display: none; }
