@@ -2903,3 +2903,7 @@ body { line-height: var(--lh-text); }
 @media (min-width: 900px) {
   #about { padding-top: var(--s-6); }
 }
+
+/* Work entries aren't links, so no hover zoom */
+.card:hover .thumb img,
+.case:hover .thumb img { transform: none; }
