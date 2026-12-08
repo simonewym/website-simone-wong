@@ -2892,3 +2892,9 @@ body { line-height: var(--lh-text); }
 
 /* No blinking availability dot */
 .status .pulse { display: none; }
+
+/* Work page: slightly smaller description text */
+.case .body > p:not(.kind) {
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+}
