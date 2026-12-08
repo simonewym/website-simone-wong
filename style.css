@@ -2903,5 +2903,5 @@ body { line-height: var(--lh-text); }
 @media (min-width: 900px) {
   .hero { min-height: 0; padding-bottom: 0; }
   .hero-blurb { margin-bottom: var(--s-3); }
-  #about { padding-top: var(--s-6); }
+  #about { padding-top: calc(var(--s-8) + var(--s-3)); }
 }
