@@ -2898,3 +2898,10 @@ body { line-height: var(--lh-text); }
   font-size: var(--fs-sm);
   line-height: 1.6;
 }
+
+/* Tighter gap between the hero and About */
+@media (min-width: 900px) {
+  .hero { min-height: 0; padding-bottom: 0; }
+  .hero-blurb { margin-bottom: var(--s-3); }
+  #about { padding-top: var(--s-6); }
+}
